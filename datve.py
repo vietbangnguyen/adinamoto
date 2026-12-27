@@ -4,7 +4,7 @@ def lay_thong_tin_ve(lua_chon):
     Lấy tên hạng vé và giá vé theo số đã chọn.
 
     Args:
-        lua_chon (str): Số của hạng vé, từ "1" đến "4".
+        lua_chon (str): Số của hạng vé, từ "1" đến "3".
 
     Returns:
         ten_hang (str): Tên hạng vé.
@@ -14,7 +14,7 @@ def lay_thong_tin_ve(lua_chon):
         return "Phổ thông", 1500000
     elif lua_chon == "2":
         return "Phổ thông đặc biệt", 2500000
-    elif lua_chon == "3":
+    else:
         return "Thương gia", 4500000
 
 
@@ -32,7 +32,7 @@ def hien_thi_bang_gia():
     print("===== BẢNG GIÁ VÉ MÁY BAY =====")
     print("Chuyến bay: Hà Nội - TP. Hồ Chí Minh")
 
-    for so in ["1", "2", "3", "4"]:
+    for so in ["1", "2", "3"]:
         ten_hang, gia_ve = lay_thong_tin_ve(so)
         print(f"{so}. {ten_hang}: {gia_ve:,} VND")
 
