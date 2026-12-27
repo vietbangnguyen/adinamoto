@@ -19,7 +19,7 @@ main() (điều phối chương trình)
 
 ## 3. Cách chạy
 ```text
-python main.py
+python datve.py
 ```
 
 ## 4. Thành viên
