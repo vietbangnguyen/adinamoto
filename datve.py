@@ -16,8 +16,6 @@ def lay_thong_tin_ve(lua_chon):
         return "Phổ thông đặc biệt", 2500000
     elif lua_chon == "3":
         return "Thương gia", 4500000
-    else:
-        return "Hạng nhất", 8000000
 
 
 # ----- Hàm 2: Hiển thị bảng giá -----
