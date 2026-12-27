@@ -46,11 +46,11 @@ def chon_hang_ve():
         Không có.
 
     Returns:
-        str: Số của hạng vé, từ "1" đến "4".
+        str: Số của hạng vé, từ "1" đến "3".
     """
     while True:
-        lua_chon = input("Chọn hạng vé (1-4): ")
-        if lua_chon in ["1", "2", "3", "4"]:
+        lua_chon = input("Chọn hạng vé (1-3): ")
+        if lua_chon in ["1", "2", "3"]:
             return lua_chon
         print("Lựa chọn không hợp lệ, vui lòng nhập lại!")
     
